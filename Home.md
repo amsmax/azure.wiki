@@ -1,1 +1,1 @@
-Welcome to the azure wiki!! And welcome!
+Ik stop zo!
